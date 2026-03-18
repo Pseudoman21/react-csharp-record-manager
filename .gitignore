@@ -1,0 +1,22 @@
+# React / Node
+client/node_modules/
+client/dist/
+client/.env
+client/.env.local
+client/.env.*.local
+
+# C# / .NET
+server/bin/
+server/obj/
+server/*.user
+server/appsettings.Development.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
