@@ -42,3 +42,7 @@ Runs on `http://localhost:5173`.
 |--------|-------------------|--------------------|
 | GET    | `/records`        | List all records   |
 | PUT    | `/records/{id}`   | Update a record    |
+
+### Preview:
+![ScreenRecording2026-03-18at10 11 35AM-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/6253f895-7b1a-4c12-ae12-6c303ecd3395)
+
